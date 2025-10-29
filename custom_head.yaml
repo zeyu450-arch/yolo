@@ -1,0 +1,9 @@
+# 训练集图片绝对路径（替换成你电脑上YOLO/images/train的实际路径）
+train: E:/YOLO/images/train  # 示例：如果你的train在D盘，就改成D:/YOLO/images/train
+# 验证集图片绝对路径（替换成你电脑上YOLO/images/val的实际路径）
+val: E:/YOLO/images/val      # 注意：Windows路径用“/”或“\\”（比如E:\\YOLO\\images\\val），避免用“\”（会报错）
+
+# 类别数量（比赛是单类别“人头”，固定为1）
+nc: 1
+# 类别名称（必须与标注时一致，比赛要求是“head”）
+names: ['head']
